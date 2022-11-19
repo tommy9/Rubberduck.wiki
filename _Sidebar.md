@@ -14,7 +14,9 @@
  * [Unit Testing](https://github.com/rubberduck-vba/Rubberduck/wiki/Unit-Testing)
     - [Quick Start](https://github.com/rubberduck-vba/Rubberduck/wiki/Unit-Testing#quickstart)
     - [AssertClass](https://github.com/rubberduck-vba/Rubberduck/wiki/Unit-Testing#the-assert-class)
-    - [Example](https://github.com/rubberduck-vba/Rubberduck/wiki/Unit-Testing#example)
+    - [Assert Example](https://github.com/rubberduck-vba/Rubberduck/wiki/Unit-Testing#assertsclass-example)
+    - [FakesClass](https://github.com/rubberduck-vba/Rubberduck/wiki/Unit-Testing#the-fakes-class)
+    - [Fakes Example](https://github.com/rubberduck-vba/Rubberduck/wiki/Unit-Testing#fakesclass-example)
  * Annotations
    - [Controlling VB_Attribute values with annotation comments](https://github.com/rubberduck-vba/Rubberduck/wiki/VB_Attribute-Annotations)
    - [Using @Folder annotations](https://github.com/rubberduck-vba/Rubberduck/wiki/Using-@Folder-Annotations)
